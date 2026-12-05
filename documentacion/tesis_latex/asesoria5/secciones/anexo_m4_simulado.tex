@@ -1,0 +1,53 @@
+% =====================================================================
+% Anexo D: prueba simulada del Modulo 4 (movida desde el capitulo 3
+% cuando el Modulo 4 real se ejecuto con la escena de control).
+% =====================================================================
+
+\section*{Anexo D. Prueba simulada del Módulo 4}
+\phantomsection\label{sec:m4-simulado}
+\addcontentsline{toc}{section}{Anexo D. Prueba simulada del Módulo 4}
+
+% Numeracion propia del anexo: figuras y tablas como D.n
+\setcounter{figure}{0}\renewcommand{\thefigure}{D.\arabic{figure}}
+\setcounter{table}{0}\renewcommand{\thetable}{D.\arabic{table}}
+
+La prueba sintética aísla la fusión sin entrenar redes ni predecir el resultado de
+la Catedral. La nave de $20\times10$\,m contiene 23\,600 puntos de cinco clases;
+DBSCAN forma 12 regiones. Los descriptores combinan centro de clase, variación por
+objeto y ruido: $f_{\mathrm{sem}}$ separa las clases conocidas,
+$f_{\mathrm{ssl}}$ las nuevas y $f_{\mathrm{geo}}$ aporta geometría, con calidad
+Sonata 1{,}5, $\alpha=0{,}5$ y $M=8$. En cinco repeticiones, la propuesta separa
+las tres clases novedosas y eleva el mIoU de 0{,}35 a 0{,}75
+(Figura~\ref{fig:m4-escena}); el script tarda tres minutos sin GPU.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{imagenes/m4_paso5_escena.png}
+\caption[Resultado del Módulo 4 simulado]{Verdad de terreno, línea base y propuesta en una repetición de la escena simulada.}
+\label{fig:m4-escena}
+\end{figure}
+
+\paragraph*{De qué depende.}
+Se varió un parámetro por vez, con cinco repeticiones y mIoU tras emparejamiento
+húngaro (Tabla~\ref{tab:m4-escenarios}).
+
+\begin{table}[!htbp]
+\centering
+\setstretch{0.95}
+\caption[Resultados de la prueba simulada del Módulo 4]{Resultados de la prueba simulada del Módulo 4. Elaboración propia.}
+\label{tab:m4-escenarios}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hsize=0.7\hsize}X>{\raggedright\arraybackslash\hsize=1.3\hsize}X@{}}
+\toprule
+\textbf{Barrido} & \textbf{Resultado} \\
+\midrule
+Calidad de Sonata, de 0 a 3 & La línea base queda en 0{,}35 siempre. La propuesta sube de 0{,}42 a 0{,}88. El aporte de $f_{\mathrm{ssl}}$ depende de que Sonata separe las clases nuevas \\
+Peso de la geometría $\alpha$, de 0 a 1 & Con $\alpha=1$, solo geometría, las dos versiones dan 0{,}51, como debe ser. La propuesta mejora al bajar $\alpha$, porque lo que aporta está en $S_s$ \\
+Vecinos por hiperarista $M$, de 1 a 16 & La propuesta mejora con $M$, de 0{,}51 a 0{,}83. Con 12 regiones, $M=16$ equivale a usarlas todas \\
+Desbalance, pilar con el 100\,\% al 10\,\% de los puntos de la columna & La propuesta cae de 0{,}75 a 0{,}52. Sinkhorn reparte por igual y parte la clase grande cuando una clase es pequeña \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Con 12 regiones, un error mueve mucho el mIoU. Sonata aporta cuando la forma no
+basta; el desbalance entre clases puede romper el equilibrio de Sinkhorn y debe
+controlarse con $\gamma$.

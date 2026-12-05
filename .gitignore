@@ -1,0 +1,64 @@
+# Datos y salidas del pipeline
+logs/
+cache/
+data/
+*.npz
+*.npy
+*.ply
+__pycache__/
+
+# Nubes crudas y planos (viven en Khipu y en la USB, no en git)
+datos_crudos/
+*.las
+*.laz
+*.dxf
+
+# Pesos de modelos y salidas de SLURM en Khipu
+*.pth
+*.pt
+*.ckpt
+slurm-*.out
+*.err
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.synctex.gz
+documentacion/tesis_latex/**/main.pdf
+region_save/
+
+# Experimentacion: datos pesados y vistas 3D (se regeneran con los scripts)
+experimentacion/datos/
+experimentacion/resultados/*.html
+experimentacion/resultados/modulo2_hyperncd/*.html
+
+# Entorno local y archivos que superan el limite de GitHub
+.venv/
+documentacion/contexto/DATA.zip
+experimentacion/resultados/modulo4_real/*.html
+experimentacion/resultados/modulo4_real_m2_epoch0/*.html
+
+# Adaptacion de Sonata en Khipu (datos, pesos y corridas pesadas)
+sonata_adaptacion/datos_pointcept/
+sonata_adaptacion/pesos_base/
+sonata_adaptacion/runs/
+experimentacion/adaptacion_sonata/resultados/visor/*.html
+experimentacion/adaptacion_sonata/resultados/m4_original/*.html
+experimentacion/adaptacion_sonata/resultados/m4_adaptado/*.html
+
+# Escena etiquetada: datos bajados de Drive y visores (se regeneran)
+experimentacion/escena_*/datos/
+experimentacion/escena_*/visor/*.html
+
+# ArCH: copias de trabajo para el visor y visor 3D (se regeneran con los scripts)
+experimentacion/arch_entrenamiento/datos_visor/
+experimentacion/arch_entrenamiento/visor/*.html
+Context/DATA.zip

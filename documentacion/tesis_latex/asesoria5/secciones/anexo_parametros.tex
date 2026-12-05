@@ -1,0 +1,77 @@
+% =====================================================================
+% Anexo G: tablas y detalle de la justificacion de parametros (Seccion 3.6),
+% movidos desde el capitulo 3 para mantener directo el cuerpo del documento.
+% =====================================================================
+
+\section*{Anexo G. Detalle de la justificación de los parámetros}
+\phantomsection\label{sec:anexo-parametros}
+\addcontentsline{toc}{section}{Anexo G. Detalle de la justificación de los parámetros}
+
+\setcounter{figure}{0}\renewcommand{\thefigure}{G.\arabic{figure}}
+\setcounter{table}{0}\renewcommand{\thetable}{G.\arabic{table}}
+
+\subsection*{G.1. Función de cada paso y efecto de omitirlo}
+
+
+La Tabla~\ref{tab:funcion} resume el aporte de cada paso y el efecto de omitirlo.
+
+\begin{table}[H]
+\centering
+\setstretch{0.95}
+\caption[Qué aporta cada paso y qué pasaría sin él]{Qué aporta cada paso y qué pasaría sin él. Elaboración propia.}
+\label{tab:funcion}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hsize=0.6\hsize}X>{\raggedright\arraybackslash\hsize=1.2\hsize}X>{\raggedright\arraybackslash\hsize=1.2\hsize}X@{}}
+\toprule
+\textbf{Paso} & \textbf{Qué aporta} & \textbf{Sin este paso} \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Unidad 1}}\\
+\hyperref[sec:u1-p1]{1. Carga} & Limita memoria y normaliza el color & Color fuera de escala \\
+\hyperref[sec:u1-p2]{2. Centrado} & Conserva la precisión UTM & Se pierden molduras y aristas \\
+\hyperref[sec:u1-p3]{3. Filtrado SOR} & Elimina puntos aislados & Superficies y normales falsas \\
+\hyperref[sec:u1-p4]{4. Voxelización} & Uniformiza densidad y reduce memoria & Sesgo por densidad y exceso de VRAM \\
+\hyperref[sec:u1-p5]{5. Normales} & Completa la entrada de Sonata & Entrada incompleta \\
+\hyperref[sec:u1-p6]{6. Escritura} & Reutiliza y audita resultados & Se repite el preprocesamiento \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Unidad 2}}\\
+\hyperref[sec:u2-p2]{2. Modelo} & Aporta conocimiento auto-supervisado & Descriptores sin información \\
+\hyperref[sec:u2-p3]{3. Preparación} & Ajusta escala y guarda el índice inverso & No hay retorno a cada punto \\
+\hyperref[sec:u2-p4]{4. Inferencia} & Produce $f_{\mathrm{ssl}}$ & Se pierde el aporte de Sonata \\
+\hyperref[sec:u2-p5]{5. Escritura} & Guarda ambas ramas para M4 & Se repiten inferencias costosas \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\subsection*{G.2. Pruebas de los parámetros}
+
+
+Cada prueba cambia un parámetro y mide calidad, ARI/NMI y costo
+(Tabla~\ref{tab:pruebas}).
+
+\begin{table}[H]
+\centering
+\setstretch{0.95}
+\caption[Pruebas de los parámetros]{Pruebas de los parámetros. Elaboración propia.}
+\label{tab:pruebas}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash\hsize=0.9\hsize}X>{\raggedright\arraybackslash\hsize=0.9\hsize}X>{\raggedright\arraybackslash\hsize=1.2\hsize}X@{}}
+\toprule
+\textbf{Prueba} & \textbf{Qué cambia} & \textbf{Valores} & \textbf{Qué se espera ver} \\
+\midrule
+P0 & Tamaño de bloque & 1, 5 y 20 millones & Ninguna diferencia en $S$ \\
+P1 & Filtrado $q,\lambda$ & Sin filtro; $q$: 10--40; $\lambda$: 1,5--3 & Rugosidad y dispersión \\
+P2 & Vóxel $\ell$ y rejilla $g$ & $\ell$: 2--10\,cm; $g$: 2 o 4\,cm & ARI y memoria GPU \\
+P3 & Vecinos de normales & 10, 20, 30 y 40 & Dispersión en planos y aristas \\
+P4 & Precisión del \texttt{.npz} & Media y simple & Cambio de ARI \\
+P5 & Tamaño de parche & 512, 1024 y 2048 & Memoria sin alterar descriptores \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\subsection*{G.3. Replicación del procedimiento}
+Para replicar, \texttt{--input} cambia el LAS; \texttt{--voxel}/\texttt{VOXEL}
+y \texttt{--grid}, la discretización; \texttt{--q}/\texttt{Q} y
+\texttt{--lam}/\texttt{LAM}, el SOR; y \texttt{--fp32} y \texttt{--semilla},
+la precisión y el azar. Se verifican los metadatos, \texttt{n\_voxel},
+\texttt{n\_sor}, memoria, ARI/NMI y repetibilidad; en otra máquina deben
+conservarse los conteos, aunque cambie el orden de las filas.

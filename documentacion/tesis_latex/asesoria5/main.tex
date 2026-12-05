@@ -1,0 +1,198 @@
+%% =====
+%% Template  UTEC Tesis - Escuela de Computación
+%% =====
+\documentclass[a4paper,12pt,oneside]{tesisutec}
+
+\selectlanguage{spanish}
+
+%% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[square, numbers, comma, sort&compress]{natbib}
+% Libreria de idioma
+\usepackage[spanish]{babel}
+% Libreria para posicionamiento
+\usepackage{float}
+% Librerias para insertar codigos
+\usepackage[spanish,onelanguage,ruled,vlined,linesnumbered]{algorithm2e}
+% Entrada y Salida de los algoritmos sin los dos puntos que agrega algorithm2e (KwSinDosPuntos).
+\makeatletter
+\renewcommand{\SetKwInput}[2]{%
+  \algocf@newcommand{#1}[1]{%
+    \sbox\algocf@inputbox{\hbox{\KwSty{#2} }}%
+    \ifthenelse{\boolean{algocf@hanginginout}}{\relax}{\algocf@seteveryparhanging{\relax}}%
+    \ifthenelse{\boolean{algocf@inoutnumbered}}{\relax}{\algocf@seteveryparnl{\relax}}%
+    {\let\\\algocf@newinput\hangindent=\wd\algocf@inputbox\hangafter=1\unhbox\algocf@inputbox##1\par}%
+    \algocf@linesnumbered%
+    \ifthenelse{\boolean{algocf@hanginginout}}{\relax}{\algocf@reseteveryparhanging}%
+  }}
+\makeatother
+\SetKwInput{KwIn}{Entrada}
+\SetKwInput{KwOut}{Salida}
+\SetCommentSty{textit}
+\DontPrintSemicolon % el pseudocodigo no muestra punto y coma al final de cada linea
+\usepackage{verbatim}
+% Librería para hipervínculos
+\usepackage{hyperref}
+% Librería necesaria para arreglar el orden de referencias en overleaf.com
+\usepackage{notoccite}
+% Tablas largas que se dividen entre paginas (glosario de anexos)
+\usepackage{longtable}
+% Diagramas de arquitectura
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,calc,shapes.geometric}
+% Estilo de los bloques de comandos: interlineado simple y fondo gris claro.
+\lstdefinestyle{comando}{basicstyle=\linespread{1}\selectfont\footnotesize\ttfamily,
+  columns=fullflexible, keepspaces=true, breaklines=true, breakindent=2em, backgroundcolor=\color{black!4},
+  frame=l, framerule=1.5pt, rulecolor=\color{black!35}, xleftmargin=1.2em,
+  framexleftmargin=0.6em, aboveskip=0.8em, belowskip=0.8em,
+  commentstyle=\color{black!55}, morecomment=[l]{\#}}
+\usepackage{comment}
+% Pagina apaisada para el diagrama de diseno
+\usepackage{pdflscape}
+\usepackage{placeins}
+\usepackage{tabularx}
+% Todas las leyendas de tablas conservan el tamaño normal del documento,
+% aunque el contenido tabular use una fuente menor para ahorrar espacio.
+\captionsetup[table]{font=normalsize}
+\captionsetup[figure]{font=normalsize}
+% Encabezados sin numero (referencias, indices): sin el espacio superior de 50 pt
+% que trae report, y con el mismo tamano que los capitulos.
+\makeatletter
+\renewcommand\@makeschapterhead[1]{{\parindent\z@\centering\normalfont
+  \interlinepenalty\@M\Large\bfseries #1\par\nobreak\vskip 20\p@}}
+\makeatother
+% Referencias con interlineado reducido.
+\renewcommand{\bibfont}{\setstretch{1.15}}
+\setlength{\bibsep}{5pt}
+% Listas con interlineado reducido y sin espacio extra entre elementos.
+\usepackage{etoolbox}
+% Flotantes: dejar mas espacio para figuras y tablas en paginas con texto y
+% alinear arriba las paginas que solo llevan flotantes.
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpbot}{0pt plus 1fil}\makeatother
+\AtBeginEnvironment{enumerate}{\setstretch{1}\setlength{\parskip}{0pt}}
+\AtBeginEnvironment{itemize}{\setstretch{1}\setlength{\parskip}{0pt}}
+\usepackage{enumitem}
+% Tablas: menos separacion entre columnas.
+\setlength{\tabcolsep}{4pt}
+\setlist{itemsep=1pt, parsep=0pt, topsep=4pt}
+% Ecuaciones un poco mas pequenas y con menos espacio arriba y abajo.
+\newcommand{\ecuacioncompacta}{\small\setlength{\abovedisplayskip}{5pt plus 2pt}%
+  \setlength{\belowdisplayskip}{5pt plus 2pt}\setlength{\abovedisplayshortskip}{2pt}%
+  \setlength{\belowdisplayshortskip}{3pt plus 1pt}}
+\AtBeginEnvironment{equation}{\ecuacioncompacta}
+\AtBeginEnvironment{equation*}{\ecuacioncompacta}
+\AtBeginEnvironment{align}{\ecuacioncompacta}
+% Pseudocodigo con interlineado simple.
+\AtBeginEnvironment{algorithm}{\setstretch{1}}
+% Indices: sin el espacio superior por defecto de tocloft.
+\setlength{\cftbeforetoctitleskip}{0pt}\setlength{\cftaftertoctitleskip}{20pt}
+\setlength{\cftbeforelottitleskip}{0pt}\setlength{\cftafterlottitleskip}{20pt}
+% Encajar el diagrama en la pagina sin agrandarlo
+\usepackage{adjustbox}
+% Enlace a la seccion donde se explica un termino, con su numero al lado
+% Tamanos de letra del diagrama iguales a los del PDF suelto (base 10 pt)
+\newcommand{\fuentediagrama}{\setstretch{1}\def\scriptsize{\fontsize{7.8}{9.4}\selectfont}\def\tiny{\fontsize{6}{7.2}\selectfont}}
+% Enlace de cada titulo del capitulo 4 a su seccion homologa del capitulo 3.
+\newcommand{\espejo}[1]{\texorpdfstring{\hfill\hspace{1em}{\normalfont\footnotesize\mdseries\itshape\color{black!55}\begingroup\hypersetup{linkcolor=black!55}\hyperref[#1]{Método~\ref*{#1}}\endgroup}}{}}
+% Etiqueta de un titulo sin numero (subsubsection* o paragraph*): su referencia muestra el numero de la subseccion que lo contiene.
+\makeatletter
+\newcommand{\etiquetahija}[1]{\phantomsection\protected@edef\@currentlabel{\thesubsection}\label{#1}}
+\makeatother
+\newcommand{\enlace}[2]{\hyperref[#1]{#2}\nobreakspace{\tiny\color{black!45}(\S\ref*{#1})}}
+% Logo de una herramienta, enlazado a la tabla de herramientas
+\newcommand{\logo}[1]{\hyperref[sec:anexo-software]{\raisebox{-0.25ex}{\includegraphics[height=1.7ex]{imagenes/logos/#1}}}}
+% Pestana de modulo: nombre en blanco enlazado a su seccion
+\newcommand{\tabmod}[2]{\hyperref[#1]{\textcolor{white}{#2}} {\tiny\color{white}(\S\ref*{#1})}}
+% Simbolo enlazado a su fila en la nomenclatura (Anexo B)
+\newcommand{\nom}[2]{\begingroup\hypersetup{linkcolor=blue!55!black}\hyperlink{nom:#1}{#2}\endgroup}
+% Igual, para operadores con limites (sumatoria, arg max)
+\newcommand{\nomop}[2]{\mathop{\nom{#1}{#2}}\limits}
+\newcommand{\enlaceec}[2]{\hyperref[#1]{#2}\nobreakspace{\tiny\color{black!45}(Ec.\,\ref*{#1})}}
+
+% Ubicación de los imágenes.
+\graphicspath{{imagenes/}{./}}
+
+\makeatletter
+% Reinsert missing \algbackskip
+\def\algbackskip{\hskip-\ALG@thistlm}
+% Ancho del numero en el indice, para que no se pegue al titulo con dos digitos.
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{2.2em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{0em}{2.8em}}
+\renewcommand*\l@subsubsection{\@dottedtocline{3}{4.3em}{3.8em}}
+\makeatother
+
+\hypersetup{urlcolor=blue, colorlinks=true}
+
+\begin{document}
+
+\frontmatter
+
+\department{CIENCIA DE LA COMPUTACIÓN}
+\degree{Bachiller}
+\major{Ciencia de la Computación}
+
+\title{Modelo híbrido HyperNCD-Sonata para el descubrimiento de clases
+novedosas en la segmentación semántica de nubes de puntos de patrimonio
+arquitectónico}
+
+\author{Renzo Felix Aponte \orcid{0000-0000-0000-0000}}
+\supervisor{Fiestas Iquira, Jose Antonio \orcid{0000-0000-0000-0000}}
+
+\date{2026}
+
+\maketitle
+
+\setstretch{1.5}
+
+\input{encabezados/dedicatoria}
+\input{encabezados/agradecimientos}
+
+\tableofcontents
+
+\newpage
+
+\listoftables
+
+\newpage
+
+\listoffigures
+
+\addtocontents{toc}{\vspace{1.5em}}
+
+%% ============================================================================
+\mainmatter
+\pagestyle{fancy}
+
+\input{secciones/resumen}
+\input{secciones/abstract}
+\input{secciones/introduccion}
+\input{secciones/capitulo1}
+\input{secciones/capitulo2}
+\input{secciones/capitulo3}
+\input{secciones/capitulo4}
+\input{secciones/conclusiones}
+\input{secciones/trabajosFuturos}
+
+%% ============================================================================
+\renewcommand{\bibname}{\hfill\Large\bf{REFERENCIAS BIBLIOGRÁFICAS}\hfill}
+
+\bibliographystyle{IEEEtran} % Estableciendo el estilo de citas IEEEtram.
+
+\bibliography{referencias} % Recibe las referencias de IEEE
+
+\input{secciones/anexos}
+% La arquitectura del encoder de Sonata entra como Anexo C.
+\input{secciones/analisis_arquitectura}
+% La prueba simulada del Modulo 4 entra como Anexo D.
+\input{secciones/anexo_m4_simulado}
+% La evidencia visual del preprocesamiento entra como Anexo E.
+\input{secciones/anexo_evidencia_m1}
+% Resultados complementarios entra como Anexo F.
+\input{secciones/anexo_complementarios}
+% Detalle de la justificacion de parametros entra como Anexo G.
+\input{secciones/anexo_parametros}
+
+\end{document}
