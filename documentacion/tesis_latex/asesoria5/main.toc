@@ -1,0 +1,112 @@
+\hfill {Pág.}\par 
+\babel@toc {spanish}{}\relax 
+\babel@toc {spanish}{}\relax 
+\vspace {1.5em}
+\contentsline {section}{\bfseries RESUMEN }{1}{chapter*.1}%
+\contentsline {section}{\bfseries ABSTRACT }{2}{chapter*.2}%
+\contentsline {section}{\bfseries INTRODUCCIÓN }{3}{chapter*.3}%
+\contentsline {section}{\bfseries Formulación del problema }{4}{chapter*.3}%
+\contentsline {section}{\bfseries Objetivos de investigación }{5}{chapter*.3}%
+\contentsline {paragraph}{Objetivo General}{5}{section*.4}%
+\contentsline {paragraph}{Objetivos Específicos}{5}{section*.4}%
+\contentsline {section}{\bfseries Justificación }{6}{section*.4}%
+\contentsline {section}{\bfseries Alcance y limitaciones }{7}{section*.4}%
+\contentsline {chapter}{\numberline {I}REVISIÓN CRÍTICA DE LA LITERATURA}{9}{chapter.5}%
+\contentsline {section}{\numberline {1.1}HyperNCD}{10}{section.7}%
+\contentsline {section}{\numberline {1.2}Sonata}{11}{section.9}%
+\contentsline {section}{\numberline {1.3}Point Transformer V3}{12}{section.14}%
+\contentsline {section}{\numberline {1.4}BRDL}{13}{section.15}%
+\contentsline {section}{\numberline {1.5}Conclusión, aportes del proyecto}{14}{section.17}%
+\contentsline {chapter}{\numberline {II}MARCO TEÓRICO}{17}{chapter.18}%
+\contentsline {section}{\numberline {2.1}Ingeniería Civil y Conservación del Patrimonio}{17}{section.19}%
+\contentsline {subsection}{\numberline {2.1.1}Nube de Puntos y su Captura}{17}{subsection.20}%
+\contentsline {subsection}{\numberline {2.1.2}Centrado de Coordenadas}{18}{subsection.23}%
+\contentsline {subsection}{\numberline {2.1.3}Vecindad de los $q$ Vecinos y Filtrado de Valores Atípicos (SOR)}{18}{subsection.25}%
+\contentsline {subsection}{\numberline {2.1.4}Vóxel y Voxelización}{19}{subsection.28}%
+\contentsline {subsection}{\numberline {2.1.5}Normal de Superficie y su Estimación}{19}{subsection.30}%
+\contentsline {subsection}{\numberline {2.1.6}Sección Espacial}{19}{subsection.32}%
+\contentsline {subsection}{\numberline {2.1.7}Segmentación Semántica y Clases}{20}{subsection.34}%
+\contentsline {section}{\numberline {2.2}Computación}{20}{section.36}%
+\contentsline {subsection}{\numberline {2.2.1}Descriptor de Punto}{20}{subsection.37}%
+\contentsline {subsubsection}{\numberline {2.2.1.1}Descriptor Semántico}{20}{subsubsection.40}%
+\contentsline {subsubsection}{\numberline {2.2.1.2}Descriptor Geométrico Analítico}{21}{subsubsection.43}%
+\contentsline {subsubsection}{\numberline {2.2.1.3}Descriptor Auto-supervisado}{21}{subsubsection.45}%
+\contentsline {subsection}{\numberline {2.2.2}Aprendizaje Auto-supervisado}{21}{subsection.46}%
+\contentsline {subsection}{\numberline {2.2.3}Serialización y Codificador PTv3}{22}{subsection.49}%
+\contentsline {subsection}{\numberline {2.2.4}Red Dispersa de Minkowski}{22}{subsection.51}%
+\contentsline {subsection}{\numberline {2.2.5}Muestreo por Rejilla e Índice Inverso}{23}{subsection.54}%
+\contentsline {subsection}{\numberline {2.2.6}Corte de Sección y Reconstrucción de Superficie}{23}{subsection.57}%
+\contentsline {section}{\numberline {2.3}Algoritmos}{23}{section.59}%
+\contentsline {subsection}{\numberline {2.3.1}Descubrimiento de Clases Novedosas (NCD)}{24}{subsection.60}%
+\contentsline {subsection}{\numberline {2.3.2}Región o Superpunto}{24}{subsection.61}%
+\contentsline {subsection}{\numberline {2.3.3}Prototipo}{24}{subsection.63}%
+\contentsline {subsection}{\numberline {2.3.4}Hipergrafo}{25}{subsection.66}%
+\contentsline {subsubsection}{\numberline {2.3.4.1}Hiperarista}{25}{subsubsection.67}%
+\contentsline {subsubsection}{\numberline {2.3.4.2}Afinidad entre Prototipos}{25}{subsubsection.69}%
+\contentsline {subsection}{\numberline {2.3.5}Pseudo-etiquetas y Sinkhorn-Knopp}{26}{subsection.71}%
+\contentsline {subsection}{\numberline {2.3.6}Arquitectura de HyperNCD}{26}{subsection.74}%
+\contentsline {subsection}{\numberline {2.3.7}Arquitectura de Sonata}{27}{subsection.80}%
+\contentsline {section}{\numberline {2.4}Métricas de Evaluación de Modelos}{28}{section.82}%
+\contentsline {subsection}{\numberline {2.4.1}IoU y mIoU}{28}{subsection.83}%
+\contentsline {subsection}{\numberline {2.4.2}Medidas de Agrupamiento}{28}{subsection.87}%
+\contentsline {subsection}{\numberline {2.4.3}Linear Probing}{29}{subsection.91}%
+\contentsline {subsection}{\numberline {2.4.4}Medidas de la Mejora}{29}{subsection.93}%
+\contentsline {section}{\numberline {2.5}Diseño de la Tesis}{30}{section.98}%
+\contentsline {subsection}{\numberline {2.5.1}Módulo 1, Preprocesamiento}{30}{subsection.100}%
+\contentsline {subsection}{\numberline {2.5.2}Módulo 2, Semántica}{30}{subsection.107}%
+\contentsline {subsection}{\numberline {2.5.3}Módulo 3, \emph {Encoder}}{31}{subsection.114}%
+\contentsline {subsection}{\numberline {2.5.4}Módulo 4, Fusión}{32}{subsection.120}%
+\contentsline {subsection}{\numberline {2.5.5}Módulo 5, Salida}{32}{subsection.126}%
+\contentsline {subsection}{\numberline {2.5.6}Diseño Propuesto e Implementación Actual}{33}{subsection.138}%
+\contentsline {chapter}{\numberline {III}MARCO METODOLÓGICO}{34}{chapter.140}%
+\contentsline {section}{\numberline {3.1}Diagrama de Flujo General}{34}{section.141}%
+\contentsline {section}{\numberline {3.2}Hardware y Repositorio}{35}{section.143}%
+\contentsline {section}{\numberline {3.3}Diseño General del Sistema}{35}{section.146}%
+\contentsline {subsection}{\numberline {3.3.1}Estructura y Contrato de los Módulos}{35}{subsection.147}%
+\contentsline {subsection}{\numberline {3.3.2}Visor 3D del Proyecto}{35}{subsection.148}%
+\contentsline {section}{\numberline {3.4}Unidad 1. Preprocesamiento}{36}{section.150}%
+\contentsline {subsection}{\numberline {3.4.1}Datos de Entrada y Ejecución}{36}{subsection.151}%
+\contentsline {subsection}{\numberline {3.4.2}Procedimiento}{36}{subsection.152}%
+\contentsline {subsection}{\numberline {3.4.3}Verificación y Reproducibilidad}{37}{subsection.169}%
+\contentsline {section}{\numberline {3.5}Unidad 2. Extracción de Descriptores y Fusión}{38}{section.170}%
+\contentsline {subsection}{\numberline {3.5.1}Rama Semántica}{38}{subsection.171}%
+\contentsline {subsection}{\numberline {3.5.2}Rama Auto-supervisada, Sonata Original y Adaptado}{38}{subsection.183}%
+\contentsline {subsection}{\numberline {3.5.3}Punto de Fusión}{40}{subsection.204}%
+\contentsline {section}{\numberline {3.6}Justificación de los Parámetros del Procedimiento}{42}{section.217}%
+\contentsline {subsection}{\numberline {3.6.1}Función de Cada Paso y Efecto de Omitirlo}{42}{subsection.218}%
+\contentsline {subsection}{\numberline {3.6.2}Pruebas de los Parámetros}{42}{subsection.219}%
+\contentsline {subsection}{\numberline {3.6.3}Replicación del Procedimiento}{42}{subsection.226}%
+\contentsline {section}{\numberline {3.7}Unidad 3. Entrenamiento, Calibración y Evaluación}{43}{section.227}%
+\contentsline {subsection}{\numberline {3.7.1}Procedimiento Experimental}{43}{subsection.228}%
+\contentsline {subsection}{\numberline {3.7.2}Protocolo de Repetición}{43}{subsection.229}%
+\contentsline {subsection}{\numberline {3.7.3}Trazabilidad de la Métrica}{43}{subsection.230}%
+\contentsline {subsection}{\numberline {3.7.4}Umbral y Dificultad por Clase}{44}{subsection.240}%
+\contentsline {chapter}{\numberline {IV}RESULTADOS}{45}{chapter.241}%
+\contentsline {section}{\numberline {4.1}Hardware y Repositorio}{45}{section.242}%
+\contentsline {section}{\numberline {4.2}Unidad 1. Preprocesamiento}{46}{section.244}%
+\contentsline {subsection}{\numberline {4.2.1}Datos de Entrada y Ejecución}{46}{subsection.245}%
+\contentsline {subsection}{\numberline {4.2.2}Procedimiento}{47}{subsection.248}%
+\contentsline {section}{\numberline {4.3}Unidad 2. Extracción de Descriptores y Fusión}{47}{section.250}%
+\contentsline {subsection}{\numberline {4.3.1}Rama Semántica}{47}{subsection.251}%
+\contentsline {subsection}{\numberline {4.3.2}Rama Auto-supervisada, Sonata Original y Adaptado}{49}{subsection.254}%
+\contentsline {subsection}{\numberline {4.3.3}Punto de Fusión}{53}{subsection.259}%
+\contentsline {section}{\numberline {4.4}Justificación de los Parámetros del Procedimiento}{55}{section.263}%
+\contentsline {subsection}{\numberline {4.4.1}Función de Cada Paso y Efecto de Omitirlo}{56}{subsection.265}%
+\contentsline {subsection}{\numberline {4.4.2}Pruebas de los Parámetros}{56}{subsection.266}%
+\contentsline {subsection}{\numberline {4.4.3}Replicación del Procedimiento}{57}{subsection.268}%
+\contentsline {section}{\numberline {4.5}Unidad 3. Entrenamiento, Calibración y Evaluación}{58}{section.269}%
+\contentsline {subsection}{\numberline {4.5.1}Procedimiento Experimental}{58}{subsection.270}%
+\contentsline {subsection}{\numberline {4.5.2}Protocolo de Repetición}{61}{subsection.277}%
+\contentsline {subsection}{\numberline {4.5.3}Trazabilidad de la Métrica}{63}{subsection.281}%
+\contentsline {subsection}{\numberline {4.5.4}Umbral y Dificultad por Clase}{65}{subsection.286}%
+\contentsline {subsection}{\numberline {4.5.5}Verificación Empírica del Entorno de Cómputo}{68}{subsection.291}%
+\contentsline {section}{\numberline {4.6}Correspondencia con los Objetivos}{68}{section.292}%
+\contentsline {section}{\bfseries CONCLUSIONES Y TRABAJOS FUTUROS }{70}{chapter*.294}%
+\contentsline {section}{\bfseries ANEXOS }{73}{appendix*.296}%
+\contentsline {section}{Anexo A. Configuración de \emph {software}}{73}{section*.297}%
+\contentsline {section}{Anexo B. Nomenclatura}{74}{section*.321}%
+\contentsline {section}{Anexo C. Arquitectura del \emph {encoder} de Sonata}{76}{section*.323}%
+\contentsline {section}{Anexo D. Prueba simulada del Módulo 4}{77}{section*.326}%
+\contentsline {section}{Anexo E. Evidencia visual del preprocesamiento}{78}{section*.329}%
+\contentsline {section}{Anexo F. Resultados complementarios}{79}{section*.334}%
+\contentsline {section}{Anexo G. Detalle de la justificación de los parámetros}{82}{section*.339}%

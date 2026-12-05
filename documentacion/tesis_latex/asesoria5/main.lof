@@ -1,0 +1,36 @@
+\babel@toc {spanish}{}\relax 
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Flujo original de HyperNCD}}{26}{figure.caption.75}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Auto-destilación de Sonata}}{27}{figure.caption.81}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Diseño del modelo híbrido propuesto}}{31}{figure.caption.99}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Flujo general del proyecto}}{34}{figure.caption.142}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Flujo del Módulo 1}}{37}{figure.caption.162}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Flujo del Módulo 2}}{39}{figure.caption.182}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Flujo del Módulo 3}}{39}{figure.caption.189}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Flujo del Módulo 4}}{41}{figure.caption.215}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces La capilla tras el Módulo 1}}{47}{figure.caption.247}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Predicción de M2 sobre la capilla}}{49}{figure.caption.253}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces La capilla en tres etapas}}{50}{figure.caption.255}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Similitud y $k$-means de los descriptores de la capilla}}{51}{figure.caption.256}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Agrupamiento de M3 sobre la capilla}}{53}{figure.caption.258}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Escena etiquetada y agrupamiento de cada método}}{54}{figure.caption.260}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Fusiones frente al M4 de pegado normalizado}}{55}{figure.caption.262}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Curvas de entrenamiento de M2 con ArCH}}{59}{figure.caption.273}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Diagnóstico de dominio de M2 sobre la capilla}}{60}{figure.caption.275}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Cabeza predicha por clase real en la capilla}}{61}{figure.caption.276}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Comparación M2--M4 con diez semillas y cuatro combinaciones}}{62}{figure.caption.279}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces IoU por clase de cada método}}{64}{figure.caption.283}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces IoU por clase frente al umbral de referencia de 70\,\%}}{67}{figure.caption.288}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Geometría de las clases frente al IoU}}{68}{figure.caption.290}%
+\contentsline {figure}{\numberline {C.1}{\ignorespaces Arquitectura del \emph {encoder} de Sonata}}{77}{figure.caption.324}%
+\contentsline {figure}{\numberline {D.1}{\ignorespaces Resultado del Módulo 4 simulado}}{78}{figure.caption.327}%
+\contentsline {figure}{\numberline {E.1}{\ignorespaces PL13 y PL7 con los puntos descartados por el SOR en rojo}}{79}{figure.caption.331}%
+\contentsline {figure}{\numberline {E.2}{\ignorespaces Cubo de 1\,m de PL7 antes y después de la voxelización}}{79}{figure.caption.332}%
+\contentsline {figure}{\numberline {E.3}{\ignorespaces Normales de PL13 y PL7 como color}}{80}{figure.caption.333}%
+\contentsline {figure}{\numberline {F.1}{\ignorespaces Recursos durante el entrenamiento de M2 con ArCH}}{80}{figure.caption.335}%
+\contentsline {figure}{\numberline {F.2}{\ignorespaces Variantes de fusión de los descriptores}}{81}{figure.caption.337}%
+\contentsline {figure}{\numberline {F.3}{\ignorespaces mIoU por módulo y por número de grupos}}{81}{figure.caption.338}%

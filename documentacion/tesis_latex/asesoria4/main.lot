@@ -1,0 +1,17 @@
+\babel@toc {spanish}{}\relax 
+\babel@toc {spanish}{}\relax 
+\contentsline {table}{\numberline {A}{\ignorespaces Cadena de reducción de datos sobre el levantamiento real disponible.}}{12}{table.caption.5}%
+\contentsline {table}{\numberline {B}{\ignorespaces Requisitos del método y recursos disponibles en el clúster Khipu (UTEC), verificados por los autores sobre los nodos asignados.}}{13}{table.caption.6}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Correspondencia entre las publicaciones revisadas, lo que aportan y el objetivo específico con el que se identifican.}}{16}{table.caption.8}%
+\contentsline {table}{\numberline {1.2}{\ignorespaces Estudio de ablación de HyperNCD sobre la partición~0 de SemanticPOSS, según la Tabla~3 de \cite {zhang2026hyperncd}. Es la evidencia cuantitativa que sostiene la hipótesis de esta tesis.}}{18}{table.caption.12}%
+\contentsline {table}{\numberline {1.3}{\ignorespaces \emph {Linear probing} sobre ScanNet, conjunto de validación, según la Tabla~5 de \cite {wu2025sonata}. Todos los métodos congelan el codificador y entrenan una única capa lineal, de modo que la columna mide calidad de la representación y no capacidad del clasificador.}}{21}{table.caption.15}%
+\contentsline {table}{\numberline {1.4}{\ignorespaces Eficiencia de PTv3 frente a la red dispersa con la que tendrá que convivir en el modelo híbrido, según la Tabla~1 de \cite {wu2024ptv3}. Medido sobre nuScenes, lote de tamaño 1, una sola RTX 4090.}}{23}{table.caption.22}%
+\contentsline {table}{\numberline {1.5}{\ignorespaces Ablación de las dos estrategias de BRDL sobre S3DIS, partición S0, según la Tabla~6 de \cite {su2025brdl}. La fila intermedia es la que importa para esta tesis: una de las dos estrategias, aplicada por separado, deja el resultado por debajo de no aplicar ninguna.}}{26}{table.caption.29}%
+\contentsline {table}{\numberline {1.6}{\ignorespaces Inventario de los siete aportes del proyecto. Cada uno nace de un estudio revisado y termina en un resultado propio que se puede verificar. La numeración sigue el orden de lectura del capítulo.}}{29}{table.caption.31}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Distribución de parámetros del \emph {encoder} de Sonata por etapa.}}{43}{table.caption.74}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Estimación de memoria de vídeo por etapa para una sección de $3\times 10^{5}$ puntos tras voxelización, en precisión simple y sin FlashAttention.}}{44}{table.caption.77}%
+\contentsline {table}{\numberline {2.3}{\ignorespaces Contraste entre las dos ramas del modelo híbrido.}}{49}{table.caption.83}%
+\contentsline {table}{\numberline {2.4}{\ignorespaces Escenarios de ejecución considerados para el cacheo de características.}}{51}{table.caption.85}%
+\contentsline {table}{\numberline {2.5}{\ignorespaces Delimitación del aporte a partir del análisis de los componentes.}}{53}{table.caption.88}%

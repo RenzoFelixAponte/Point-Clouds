@@ -1,0 +1,40 @@
+\babel@toc {spanish}{}\relax 
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Aportes del proyecto}}{9}{table.caption.6}%
+\contentsline {table}{\numberline {1.2}{\ignorespaces Ablación de HyperNCD en SemanticPOSS}}{10}{table.caption.8}%
+\contentsline {table}{\numberline {1.3}{\ignorespaces \emph {Linear probing} sobre ScanNet}}{11}{table.caption.10}%
+\contentsline {table}{\numberline {1.4}{\ignorespaces Ablación de BRDL en S3DIS}}{14}{table.caption.16}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Implementación actual y aporte por módulo}}{33}{table.caption.139}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Equipo, tiempo y memoria de cada etapa}}{45}{table.caption.243}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Clases de la capilla antes y después del Módulo 1}}{46}{table.caption.246}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Metadatos de la capilla, PL13 y PL7}}{47}{table.caption.249}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces M2 como clasificador punto a punto en la capilla}}{48}{table.caption.252}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Sonata original y adaptado sobre la capilla}}{52}{table.caption.257}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Barrido de fusiones}}{55}{table.caption.261}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces Parámetros efectivos de M2 y M4}}{56}{table.caption.264}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces Resultados de las pruebas P1 a P3}}{57}{table.caption.267}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces Control positivo del M2 entrenado con SemanticPOSS}}{58}{table.caption.271}%
+\contentsline {table}{\numberline {4.10}{\ignorespaces IoU por clase del entrenamiento de M2 con ArCH}}{59}{table.caption.272}%
+\contentsline {table}{\numberline {4.11}{\ignorespaces Transferencia de M2 a la capilla con tres checkpoints}}{60}{table.caption.274}%
+\contentsline {table}{\numberline {4.12}{\ignorespaces Resultados de M2--M4 con diez semillas}}{61}{table.caption.278}%
+\contentsline {table}{\numberline {4.13}{\ignorespaces Cada módulo por separado en la capilla}}{63}{table.caption.280}%
+\contentsline {table}{\numberline {4.14}{\ignorespaces IoU por clase en la capilla}}{63}{table.caption.282}%
+\contentsline {table}{\numberline {4.15}{\ignorespaces Falsos positivos y negativos por clase}}{65}{table.caption.284}%
+\contentsline {table}{\numberline {4.16}{\ignorespaces Sonda lineal sobre los descriptores de Sonata}}{65}{table.caption.285}%
+\contentsline {table}{\numberline {4.17}{\ignorespaces IoU por clase frente al umbral de 70\,\%}}{66}{table.caption.287}%
+\contentsline {table}{\numberline {4.18}{\ignorespaces Geometría de cada clase de la capilla}}{67}{table.caption.289}%
+\contentsline {table}{\numberline {4.19}{\ignorespaces Correspondencia entre objetivos y resultados}}{69}{table.caption.293}%
+\contentsline {table}{\numberline {A.1}{\ignorespaces Herramientas por módulo}}{73}{table.caption.298}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces Archivos del sistema}}{73}{table.caption.299}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces Requisitos del método y recursos del clúster Khipu}}{73}{table.caption.300}%
+\contentsline {table}{\numberline {A.4}{\ignorespaces Origen de las tablas de resultados}}{74}{table.caption.301}%
+\contentsline {table}{\numberline {C.1}{\ignorespaces Parámetros del \emph {encoder} de Sonata por etapa}}{76}{table.caption.325}%
+\contentsline {table}{\numberline {D.1}{\ignorespaces Resultados de la prueba simulada del Módulo 4}}{78}{table.caption.328}%
+\contentsline {table}{\numberline {E.1}{\ignorespaces Coordenadas de PL13 y PL7 antes y después del centrado}}{78}{table.caption.330}%
+\contentsline {table}{\numberline {F.1}{\ignorespaces mIoU con una sola semilla}}{80}{table.caption.336}%
+\contentsline {table}{\numberline {G.1}{\ignorespaces Qué aporta cada paso y qué pasaría sin él}}{82}{table.caption.340}%
+\contentsline {table}{\numberline {G.2}{\ignorespaces Pruebas de los parámetros}}{82}{table.caption.341}%
