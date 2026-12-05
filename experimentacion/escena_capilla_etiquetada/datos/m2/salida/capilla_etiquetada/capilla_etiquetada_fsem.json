@@ -1,0 +1,38 @@
+{
+  "input": "/content/work/capilla_etiquetada.npy",
+  "ckpt": "/content/drive/MyDrive/PFC1_HyperNCD_Sonata/m2/entrada/datos_m2_descomprimidos/hyperncd/checkpoints/SemanticPOSS/split0_run4/SemanticPOSS_S0_best-epoch=8-step=11196.ckpt",
+  "ckpt_info": {
+    "num_labeled": 9,
+    "num_unlabeled": 4,
+    "split": 0,
+    "epoch": 8,
+    "global_step": 11196
+  },
+  "voxel_size": 0.05,
+  "n_original": 1135946,
+  "n_rejilla_me": 927988,
+  "pct_retenido": 81.69,
+  "dim_fsem": 96,
+  "dtype": "float16",
+  "vram_pico_gb": 3.198,
+  "t_lectura_s": 0.272,
+  "t_forward_s": 1.781,
+  "voxeles_por_s": 521025.0,
+  "puntos_clases_conocidas": 9717,
+  "puntos_clases_novedosas": 1126229,
+  "conteo_por_clase": {
+    "0": 1750,
+    "1": 935,
+    "2": 345,
+    "3": 268,
+    "4": 6016,
+    "5": 1,
+    "6": 98,
+    "7": 24,
+    "8": 280,
+    "9": 1117335,
+    "10": 267,
+    "11": 6122,
+    "12": 2505
+  }
+}

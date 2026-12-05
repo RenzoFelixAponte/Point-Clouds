@@ -1,0 +1,18 @@
+{
+  "input": [
+    "/content/work/capilla_etiquetada.las"
+  ],
+  "voxel": 0.05,
+  "q": 20,
+  "lambda": 2.0,
+  "prevoxel": 0.0,
+  "offset_utm": [
+    278766.9803,
+    8667748.79425,
+    171.2524
+  ],
+  "n_crudo": 3380661,
+  "n_sor": 3277440,
+  "n_voxel": 1135946,
+  "segundos": 9.3
+}

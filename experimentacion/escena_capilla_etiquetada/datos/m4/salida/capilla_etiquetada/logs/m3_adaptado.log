@@ -1,0 +1,16 @@
+W1110 00:53:36.491000 8608 torch/fx/_symbolic_trace.py:57] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+[1/4] leyendo /content/work/capilla_etiquetada.npy
+      1135946 puntos (0.1s)
+[2/4] cargando Sonata preentrenado
+Loading checkpoint in local path: /content/drive/MyDrive/PFC1_HyperNCD_Sonata/m3/pesos/sonata_catedral.pth ...
+Model params: 108.46M
+[3/4] transform (GridSample = 0.02 m)
+      1135946 -> 1133238 puntos (99.8% retenido)
+[4/4] forward
+      forward en 27.0s
+
+>>> FEATURES SSL: (1133238, 1088)   dim f_ssl = 1088
+>>> VRAM PICO:    10.49 GB
+>>> TIEMPO:       lectura 0.1s | forward 27.0s
+>>> RENDIMIENTO:  41,959 puntos/s
+guardado -> /content/work/capilla_etiquetada_feats_adaptado.npz

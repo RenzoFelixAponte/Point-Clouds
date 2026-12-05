@@ -1,0 +1,10 @@
+
+# Datos pesados (no caben en GitHub)
+*.npz
+*.las
+*.laz
+*.pth
+*.ply
+*.npy
+experimentacion/**/visor*.html
+experimentacion/**/modulo*_PL*.html

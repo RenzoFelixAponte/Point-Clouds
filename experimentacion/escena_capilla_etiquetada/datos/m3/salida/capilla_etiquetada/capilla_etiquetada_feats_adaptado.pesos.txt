@@ -1,0 +1,1 @@
+/content/drive/MyDrive/PFC1_HyperNCD_Sonata/m3/pesos/sonata_catedral.pth

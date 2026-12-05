@@ -1,0 +1,24 @@
+{
+  "n_puntos": 1135946,
+  "clases": [
+    "arco",
+    "columna",
+    "cupula",
+    "pared",
+    "techo",
+    "otro"
+  ],
+  "puntos_por_clase": {
+    "arco": 47789,
+    "columna": 33278,
+    "cupula": 110152,
+    "pared": 173886,
+    "techo": 75056,
+    "otro": 695785
+  },
+  "sin_etiqueta": 0,
+  "max_dist_m": 0.1,
+  "dist_mediana_m": 0.012177405698674228,
+  "dist_p95_m": 0.019567376177424156,
+  "dist_max_m": 0.03615878436482389
+}

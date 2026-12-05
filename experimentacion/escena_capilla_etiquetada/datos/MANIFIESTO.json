@@ -1,0 +1,83 @@
+{
+ "escena": "capilla_etiquetada",
+ "fecha": "2026-11-10 01:03",
+ "con_features": false,
+ "archivos": [
+  {
+   "ruta": "m1/salida/capilla_etiquetada/capilla_etiquetada.json",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m1/salida/capilla_etiquetada/capilla_etiquetada.npy",
+   "MB": 39.0
+  },
+  {
+   "ruta": "m1/salida/capilla_etiquetada/capilla_etiquetada_etiquetas.json",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m1/salida/capilla_etiquetada/capilla_etiquetada_etiquetas.npy",
+   "MB": 1.08
+  },
+  {
+   "ruta": "m1/entrada/capilla_etiquetada/capilla_etiquetada_etiquetas.npz",
+   "MB": 35.36
+  },
+  {
+   "ruta": "m2/salida/capilla_etiquetada/capilla_etiquetada_fsem.ckpt.txt",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m2/salida/capilla_etiquetada/capilla_etiquetada_fsem.csv",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m2/salida/capilla_etiquetada/capilla_etiquetada_fsem.json",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m2/salida/capilla_etiquetada/capilla_etiquetada_fsem.npz",
+   "MB": 156.1
+  },
+  {
+   "ruta": "m3/salida/capilla_etiquetada/capilla_etiquetada_feats_adaptado.pesos.txt",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m3/salida/capilla_etiquetada/capilla_etiquetada_feats_original.pesos.txt",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/evaluacion/evaluacion.json",
+   "MB": 0.04
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/evaluacion/evaluacion.md",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/evaluacion/evaluacion_miou.png",
+   "MB": 0.04
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/logs/m2.log",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/logs/m3_adaptado.log",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/logs/m3_original.log",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/logs/m4_adaptado.log",
+   "MB": 0.0
+  },
+  {
+   "ruta": "m4/salida/capilla_etiquetada/logs/m4_original.log",
+   "MB": 0.0
+  }
+ ]
+}

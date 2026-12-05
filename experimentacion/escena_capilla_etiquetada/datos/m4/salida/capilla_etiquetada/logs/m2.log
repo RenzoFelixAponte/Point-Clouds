@@ -1,0 +1,21 @@
+[1/4] leyendo /content/work/capilla_etiquetada.npy
+      1,135,946 puntos (0.27s)
+[2/4] cargando checkpoint de HyperNCD: /content/drive/MyDrive/PFC1_HyperNCD_Sonata/m2/entrada/datos_m2_descomprimidos/hyperncd/checkpoints/SemanticPOSS/split0_run4/SemanticPOSS_S0_best-epoch=8-step=11196.ckpt
+Cosine Classifier
+Cosine Classifier
+Equiangular Classifier
+      split=0 | epoch=8 | step=11196 | clases conocidas=9 | clases novedosas=4
+[3/4] cuantizando con MinkowskiEngine (voxel = 0.05 m)
+      1,135,946 -> 927,988 vóxeles (81.69% retenido)
+[4/4] forward en GPU
+      forward en 1.78s
+
+>>> FEATURES SEMÁNTICAS (f_sem): (927988, 96)   dim f_sem = 96
+>>> VRAM PICO:    3.20 GB
+>>> TIEMPO:       lectura 0.27s | forward 1.78s
+>>> RENDIMIENTO:  521,025 vóxeles/s
+>>> PREDICCIÓN:   conocidas=9,717 (0.9%) | novedosas=1,126,229 (99.1%)
+>>> CONTEO POR CLASE (sobre 1,135,946 puntos): {0: 1750, 1: 935, 2: 345, 3: 268, 4: 6016, 5: 1, 6: 98, 7: 24, 8: 280, 9: 1117335, 10: 267, 11: 6122, 12: 2505}
+guardado -> /content/work/capilla_etiquetada_fsem.npz
+resumen  -> /content/work/capilla_etiquetada_fsem.json
+tabla    -> /content/work/capilla_etiquetada_fsem.csv

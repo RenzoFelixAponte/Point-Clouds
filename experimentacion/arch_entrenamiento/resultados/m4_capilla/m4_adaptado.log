@@ -1,0 +1,8 @@
+﻿puntos 1,135,946  novedosos segun M2 12.6%
+--todos: se agrupan todos los puntos
+regiones 3,831 (celda 0.75 m, >= 30 puntos); cubren 99.5% de los novedosos
+descriptores listos (13s)
+K=6 listo (31s)
+K=8 listo (49s)
+K=12 listo (67s)
+[ok] experimentacion\arch_entrenamiento\resultados\m4_capilla\m4_adaptado  (68s)
